@@ -332,6 +332,8 @@ export const SCHOOL_CONFIG = {
   theme: {
     /** Stripes, tagline text, soft dividers – amber gold from logo */
     accent: '#F09822',
+    /** Tagline uses the school's existing ribbon accent. */
+    ribbonTagline: '#F09822',
     /** Four-stop diagonal ribbon – deep navy to royal/slate blue */
     ribbonGradient: ['#113053', '#163E6A', '#1D69A6', '#4F657B'] as const,
     /** Optional stops for expo-linear-gradient (length must match ribbonGradient) */
